@@ -1,23 +1,16 @@
-import logo from './logo.svg';
-import './App.css';
+import Cartao from "./Cartao";
+import Pagina from "./Pagina";
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div>
+      <h1> For The Emperror </h1>
+      <Pagina>
+      <Cartao titulo="Maximus" descricao="5 estrelas" cargo="Comandante"/>
+      <Cartao titulo="Marcus" descricao="4 estrelas" cargo="Tenente"/>
+      <Cartao titulo="Emilio" descricao="3 estrelas" cargo="Soldado"/>
+      <Cartao titulo="Jonas" descricao="2 estrelas" cargo="Sargento"/>
+      </Pagina>
     </div>
   );
 }
