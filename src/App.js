@@ -1,5 +1,7 @@
 import Cartao from "./Cartao";
 import Pagina from "./Pagina";
+import Contador from "./Contador";
+import Relogio from "./Relogio";
 
 function App() {
   return (
@@ -11,6 +13,8 @@ function App() {
       <Cartao titulo="Emilio" descricao="3 estrelas" cargo="Soldado"/>
       <Cartao titulo="Jonas" descricao="2 estrelas" cargo="Sargento"/>
       </Pagina>
+      <Contador/>
+      <Relogio/>
     </div>
   );
 }
